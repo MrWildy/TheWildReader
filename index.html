@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="TheWildReader — an open-source Python workspace analyzer that explains folders, files, strings, entropy, and risk in plain English." />
+  <meta name="theme-color" content="#050816" />
+  <title>TheWildReader</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="top"></div>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <div class="page-backdrop" aria-hidden="true"></div>
+  <div class="page-grid" aria-hidden="true"></div>
+
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Primary navigation">
+      <div class="brand-lockup">
+        <div class="brand-mark" aria-hidden="true">
+          <i class="fa-solid fa-brain"></i>
+        </div>
+        <div class="brand-copy">
+          <span class="brand-name">TheWildReader</span>
+          <span class="brand-tagline">Workspace file analysis</span>
+        </div>
+      </div>
+
+      <div class="sidebar-card">
+        <div class="status-line">
+          <span class="status-dot"></span>
+          <span>Local-first analysis</span>
+        </div>
+        <p>
+          Open a folder, inspect every file, and understand what it is doing without getting buried in raw data.
+        </p>
+      </div>
+
+      <nav class="sidebar-nav">
+        <a href="#overview"><i class="fa-solid fa-globe"></i> Overview</a>
+        <a href="#workspace"><i class="fa-solid fa-folders"></i> Workspace</a>
+        <a href="#analysis"><i class="fa-solid fa-magnifying-glass"></i> Analysis</a>
+        <a href="#assistant"><i class="fa-regular fa-comment-dots"></i> Assistant</a>
+        <a href="#faq"><i class="fa-solid fa-puzzle-piece"></i> FAQ</a>
+      </nav>
+
+      <div class="sidebar-actions">
+        <a class="btn btn-primary" href="https://discord.gg/KVRkRfpJdD" target="_blank" rel="noreferrer">
+          <i class="fa-brands fa-discord"></i>
+          Join Discord
+        </a>
+        <a class="btn btn-secondary" href="#assistant">
+          <i class="fa-solid fa-link"></i>
+          Open Assistant
+        </a>
+      </div>
+    </aside>
+
+    <main id="content" class="main-panel">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">
+            <i class="fa-solid fa-bolt"></i>
+            Open source • Python • Folder workspace analysis
+          </p>
+          <h1>Understand anything with the help of TheWildReader.</h1>
+          <p class="lead">
+            TheWildReader opens folders as workspaces and hearts as homes. Made by Mr_Wildy (@awildhamster).
+          </p>
+        </div>
+
+        <div class="topbar-actions">
+          <a class="btn btn-primary" href="https://discord.gg/KVRkRfpJdD" target="_blank" rel="noreferrer">
+            <i class="fa-brands fa-discord"></i>
+            Join Discord
+          </a>
+          <a class="btn btn-secondary" href="#workspace">
+            <i class="fa-solid fa-rocket"></i>
+            Explore the workspace
+          </a>
+        </div>
+      </header>
+
+      <section id="overview" class="hero-grid">
+        <article class="hero-panel hero-copy">
+          <div class="panel-kicker">
+            <i class="fa-solid fa-globe"></i>
+            What this project is
+          </div>
+
+          <h2>A workspace-based analyzer built for curiosity, debugging, and safe inspection.</h2>
+          <p>
+            TheWildReader is an open-source project made in Python. It lets people open a folder as a workspace and inspect the files inside without losing the bigger picture.
+          </p>
+          <p>
+            Instead of forcing you to stare at raw file noise, it pulls out useful signals and explains them in a way that actually makes sense.
+          </p>
+
+          <div class="feature-chips">
+            <span><i class="fa-solid fa-folders"></i> Workspace folders</span>
+            <span><i class="fa-solid fa-file"></i> File preview</span>
+            <span><i class="fa-solid fa-cloud-binary"></i> Binary clues</span>
+            <span><i class="fa-solid fa-triangle-exclamation"></i> Risk signals</span>
+          </div>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#analysis">
+              <i class="fa-solid fa-magnifying-glass"></i>
+              See analysis flow
+            </a>
+            <a class="btn btn-secondary" href="#assistant">
+              <i class="fa-solid fa-comment-dots"></i>
+              Open assistant
+            </a>
+          </div>
+        </article>
+
+        <article class="hero-panel hero-summary">
+          <div class="panel-kicker">
+            <i class="fa-solid fa-chart-bar"></i>
+            Current workspace summary
+          </div>
+
+          <div class="summary-grid">
+            <div class="summary-item">
+              <span>Files</span>
+              <strong>148</strong>
+            </div>
+            <div class="summary-item">
+              <span>Folders</span>
+              <strong>17</strong>
+            </div>
+            <div class="summary-item">
+              <span>Strings extracted</span>
+              <strong>2,940</strong>
+            </div>
+            <div class="summary-item">
+              <span>Approx. risk</span>
+              <strong>72/100</strong>
+            </div>
+            <div class="summary-item">
+              <span>Entropy</span>
+              <strong>7.41</strong>
+            </div>
+            <div class="summary-item">
+              <span>Status</span>
+              <strong>Ready</strong>
+            </div>
+          </div>
+
+          <div class="summary-notes">
+            <p><i class="fa-solid fa-brain"></i> Plain-English explanations for non-experts.</p>
+            <p><i class="fa-solid fa-computer"></i> Good for scripts, projects, and unknown folders.</p>
+            <p><i class="fa-solid fa-bolt"></i> Designed to stay responsive while scanning.</p>
+          </div>
+        </article>
+      </section>
+
+      <section id="workspace" class="content-section">
+        <div class="section-heading">
+          <p class="eyebrow">
+            <i class="fa-solid fa-folders"></i>
+            Workspace view
+          </p>
+          <h2>Everything you need to inspect a folder without drowning in raw data.</h2>
+          <p>
+            The goal is not just to show files. The goal is to show what kind of workspace you are dealing with, what stands out, and which items deserve a closer look.
+          </p>
+        </div>
+
+        <div class="workspace-layout">
+          <article class="panel">
+            <div class="panel-head">
+              <h3><i class="fa-solid fa-list"></i> What the workspace shows</h3>
+              <span class="panel-badge">Live snapshot</span>
+            </div>
+
+            <div class="signal-list">
+              <div class="signal-row">
+                <div class="signal-meta">
+                  <i class="fa-solid fa-file"></i>
+                  <div>
+                    <strong>index.py</strong>
+                    <span>Python script • 420 lines • 15,214 characters</span>
+                  </div>
+                </div>
+                <span class="signal-value neutral">Script</span>
+              </div>
+
+              <div class="signal-row">
+                <div class="signal-meta">
+                  <i class="fa-solid fa-cloud-binary"></i>
+                  <div>
+                    <strong>loader.bin</strong>
+                    <span>Binary content • strings extracted • no readable source</span>
+                  </div>
+                </div>
+                <span class="signal-value warning">Inspect</span>
+              </div>
+
+              <div class="signal-row">
+                <div class="signal-meta">
+                  <i class="fa-solid fa-link"></i>
+                  <div>
+                    <strong>config.json</strong>
+                    <span>Network indicators found • URLs • paths • references</span>
+                  </div>
+                </div>
+                <span class="signal-value alert">Risk</span>
+              </div>
+
+              <div class="signal-row">
+                <div class="signal-meta">
+                  <i class="fa-solid fa-computer"></i>
+                  <div>
+                    <strong>readme.md</strong>
+                    <span>Documentation • plain text • easy to summarize</span>
+                  </div>
+                </div>
+                <span class="signal-value good">Safe</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="panel">
+            <div class="panel-head">
+              <h3><i class="fa-solid fa-chart-bar"></i> Analysis metrics</h3>
+              <span class="panel-badge">Estimated</span>
+            </div>
+
+            <div class="metrics-grid">
+              <div class="metric-card">
+                <span class="metric-label">Approximate risk</span>
+                <strong>72/100</strong>
+                <p>Medium concern based on observed strings, structure, and signals.</p>
+              </div>
+
+              <div class="metric-card">
+                <span class="metric-label">Entropy score</span>
+                <strong>7.41</strong>
+                <p>Higher entropy can indicate packed, compressed, or obfuscated content.</p>
+              </div>
+
+              <div class="metric-card">
+                <span class="metric-label">Readable content</span>
+                <strong>61%</strong>
+                <p>Enough text and code to explain the workspace without losing context.</p>
+              </div>
+
+              <div class="metric-card">
+                <span class="metric-label">Low-level data</span>
+                <strong>39%</strong>
+                <p>Binary-heavy items and compressed content that need deeper inspection.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="analysis" class="content-section">
+        <div class="section-heading">
+          <p class="eyebrow">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            How the analyzer behaves
+          </p>
+          <h2>Useful enough for developers, readable enough for everyone else.</h2>
+        </div>
+
+        <div class="feature-grid">
+          <article class="panel">
+            <h3><i class="fa-solid fa-folder-open"></i> Workspace model</h3>
+            <p>
+              TheWildReader treats a folder as a workspace, not just a random collection of files. That makes it easier to understand relationships, spot patterns, and keep the bigger picture in view.
+            </p>
+          </article>
+
+          <article class="panel">
+            <h3><i class="fa-solid fa-file-code"></i> Script handling</h3>
+            <p>
+              When the file is a script or plain text, the app can show readable code, metadata, and structural clues. That helps users understand what the file does without getting lost in raw output.
+            </p>
+          </article>
+
+          <article class="panel">
+            <h3><i class="fa-solid fa-file-binary"></i> Binary handling</h3>
+            <p>
+              If the file is compiled or low-level, it does not pretend to fully decompile it. Instead, it focuses on strings, metadata, entropy, and other practical signals that still reveal a lot.
+            </p>
+          </article>
+
+          <article class="panel">
+            <h3><i class="fa-solid fa-triangle-exclamation"></i> Risk estimation</h3>
+            <p>
+              The risk score is approximate, not magical. It is there to help users triage what to inspect first, especially when a folder contains suspicious behavior, unusual strings, or high entropy.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="assistant" class="content-section">
+        <div class="section-heading">
+          <p class="eyebrow">
+            <i class="fa-solid fa-comment-dots"></i>
+            Assistant panel
+          </p>
+          <h2>Ask about the project with quick categories and cleaner answers.</h2>
+          <p>
+            Pick a category, choose a question, and the assistant replies in a way that feels natural instead of robotic.
+          </p>
+        </div>
+
+        <div class="panel assistant-panel">
+          <div class="panel-head">
+            <h3><i class="fa-solid fa-brain"></i> TheWildReader Assistant</h3>
+            <span class="panel-badge">Pre-written answers</span>
+          </div>
+
+          <div class="chat-window" id="chat-box" aria-live="polite">
+            <div class="chat-message assistant">
+              <div class="message-icon">
+                <i class="fa-solid fa-brain"></i>
+              </div>
+              <div class="message-body">
+                <div class="assistant-response">
+                  <div class="assistant-response-header">
+                    <i class="fa-solid fa-brain"></i>
+                    <strong>TheWildReader Assistant</strong>
+                  </div>
+                  <div class="assistant-response-body">
+                    <p>
+                      TheWildReader is built to help people understand a folder without manually fighting through every file.
+                    </p>
+                    <p>
+                      Use the categories below to jump into the parts that matter most.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="assistant-controls">
+            <p class="assistant-hint">Choose a category first.</p>
+
+            <div class="prompt-grid category-grid" id="categoryView">
+              <button class="prompt-chip" type="button" data-category="general">
+                <i class="fa-solid fa-brain"></i>
+                General
+              </button>
+              <button class="prompt-chip" type="button" data-category="analysis">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                Analysis
+              </button>
+              <button class="prompt-chip" type="button" data-category="files">
+                <i class="fa-solid fa-file"></i>
+                Files
+              </button>
+              <button class="prompt-chip" type="button" data-category="security">
+                <i class="fa-solid fa-triangle-exclamation"></i>
+                Security
+              </button>
+            </div>
+
+            <div class="question-grid hidden" id="questionView"></div>
+
+            <button type="button" class="btn btn-secondary hidden back-button" id="backBtn">
+              <i class="fa-solid fa-arrow-left"></i>
+              Back to categories
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" class="content-section">
+        <div class="section-heading">
+          <p class="eyebrow">
+            <i class="fa-solid fa-puzzle-piece"></i>
+            Frequently asked questions
+          </p>
+          <h2>Short answers that still feel useful.</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>
+              <span><i class="fa-solid fa-triangle-exclamation"></i> Is TheWildReader safe to use?</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </summary>
+            <p>
+              It is designed to inspect files, not execute them. The goal is to read, explain, and surface signals before anything is opened elsewhere.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span><i class="fa-solid fa-computer"></i> What kind of files does it handle?</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </summary>
+            <p>
+              It works best with scripts, text files, configs, logs, and mixed folders. For binaries, it focuses on strings, metadata, and practical indicators.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span><i class="fa-solid fa-chart-bar"></i> What does the risk score mean?</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </summary>
+            <p>
+              It is a quick estimate used for triage. A higher score means the file deserves a closer look, not that it is automatically bad.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span><i class="fa-brands fa-discord"></i> How do people get the project?</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </summary>
+            <p>
+              The project is shared through our Discord community, where people can grab it, test it, and help shape it.
+            </p>
+          </details>
+        </div>
+      </section>
+
+      <section class="content-section cta-section">
+        <div class="cta-panel">
+          <div class="cta-copy">
+            <p class="eyebrow">
+              <i class="fa-solid fa-rocket"></i>
+              Ready to launch
+            </p>
+            <h2>When will TheWildReader get shared to the public?</h2>
+            <p>The prototype is in the testing stage. We're polishing it to make sure it doesn't let anyone down.
+            </p>
+          </div>
+
+          <div class="cta-actions">
+            <a class="btn btn-primary" href="https://discord.gg/KVRkRfpJdD" target="_blank" rel="noreferrer">
+              <i class="fa-brands fa-discord"></i>
+              Join Discord
+            </a>
+            <button class="btn btn-secondary" type="button" id="backTopBtn">
+              <i class="fa-solid fa-arrow-up"></i>
+              Back to top
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <p>
+          <i class="fa-solid fa-brain"></i>
+          TheWildReader • Open source Python workspace analyzer
+        </p>
+        <p>
+          Built for curious users, developers, and anyone who wants to understand unknown files in plain English.
+        </p>
+      </footer>
+    </main>
+  </div>
+
+  <script src="particles.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
